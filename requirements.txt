@@ -1,0 +1,6 @@
+accelerate
+faiss-cpu
+gitpython
+sentence-transformers
+torch
+transformers
